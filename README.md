@@ -24,11 +24,11 @@ CS student. I started learning programming basics with C++, Data Structures, and
 <!-- REPO_LIST:START -->
 | Project | Description | Language |
 | :--- | :--- | :--- |
+| [**gym-management-system**](https://github.com/M0hamed05/gym-management-system) | A system built to handle core CRUD operations in a gym management system for both members and products, while automating time-consuming manual tasks like freeze requests and admin operations. Built after full documentation throughout the term under the System Analysis and Design course with a great team. | `C#` |
 | [**usePopcorn**](https://github.com/M0hamed05/usePopcorn) | A React movie discovery and watchlist application powered by the OMDb API, featuring live search with debouncing/abort controllers, star ratings, custom hooks, and Local Storage persistence. | `JavaScript` |
 | [**react-shopping-cart**](https://github.com/M0hamed05/react-shopping-cart) | A multi-view React shopping cart built without a tutorial, featuring live search, price/rating sorting, and Local Storage persistence. | `JavaScript` |
 | [**workflow-tools**](https://github.com/M0hamed05/workflow-tools) | Tools was made to save time and improve productivity while learning or working on the device. Built using vibe coding with antigravity | `C#` |
 | [**github-user-finder**](https://github.com/M0hamed05/github-user-finder) | Search using your username to get a simple profile view and analysis—including the most used programming language and recent repositories—built as a modular Vanilla JavaScript responsive web app with light/dark theme support. Built to practice REST APIs and LocalStorage. | `HTML` |
-| [**typing-speed-test**](https://github.com/M0hamed05/typing-speed-test) | A place where you can test and practice your typing speed using your own custom sentences or difficulty levels, in Arabic or English, either by yourself or against the PC. Built with HTML, CSS, and JavaScript to practice DOM manipulation. | `JavaScript` |
 <!-- REPO_LIST:END -->
 
 ## 📊 GitHub Stats:
